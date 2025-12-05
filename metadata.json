@@ -1,0 +1,5 @@
+{
+  "name": "Gemini Chat Connect",
+  "description": "A sophisticated AI-powered chat application featuring a familiar social messaging interface. Ask questions, analyze documents, and share images with the powerful Gemini 3 Pro model.",
+  "requestFramePermissions": []
+}
